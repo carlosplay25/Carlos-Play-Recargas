@@ -6,17 +6,126 @@
 <meta name="theme-color" content="#090d18">
 <title>Carlos Play Recargas</title>
 <style>
-:root{--bg:#080c16;--surface:#111827;--line:#29364e;--text:#f5f7ff;--muted:#9ba8bf;--mint:#23dfbd;--purple:#7655f5}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Arial,sans-serif}button,input,select{font:inherit}a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+:root{--bg:#070b18;--surface:#10172b;--line:#293b65;--text:#f5f7ff;--muted:#a6b4d0;--mint:#35b8ff;--purple:#9255ff}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Arial,sans-serif}button,input,select{font:inherit}a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
 header{position:sticky;top:0;z-index:10;background:#090e19ee;border-bottom:1px solid #263149;backdrop-filter:blur(12px)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:950;letter-spacing:.4px;display:flex;align-items:center;gap:9px}.brand-mark{background:linear-gradient(140deg,var(--purple),var(--mint));padding:10px;border-radius:12px}.brand span:last-child span{color:var(--mint)}.links,.nav-actions{display:flex;align-items:center;gap:12px}.links{font-size:13px;color:#bac4d6}.btn{border:0;border-radius:11px;padding:11px 15px;background:linear-gradient(105deg,var(--purple),#3986ed,var(--mint));color:white;font-weight:800;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:7px}.btn.outline{background:#141d30;border:1px solid var(--line)}.btn.small{font-size:12px;padding:9px 11px}.btn:disabled{opacity:.6;cursor:not-allowed}
 .hero{padding:65px 0;background:radial-gradient(ellipse at 80% 30%,#214b6a66,transparent 40%),radial-gradient(ellipse at 15% 20%,#6544b344,transparent 40%)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.eyebrow{display:inline-block;color:var(--mint);font-size:12px;font-weight:900;letter-spacing:1.4px;background:#20dcb51a;border:1px solid #20dcb54a;padding:8px 12px;border-radius:30px}.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.04;letter-spacing:-1.5px;margin:18px 0}.gradient{background:linear-gradient(90deg,#b7c5ff,#65e9d1);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p,.section-head p{color:var(--muted);line-height:1.7}.hero-buttons,.trust{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.trust{font-size:13px;color:#c2cce0}.trust span:before{content:"✓ ";color:var(--mint)}.hero-art{min-height:280px;border:1px solid #34435e;border-radius:27px;background:linear-gradient(145deg,#1a2b48,#101727);display:grid;place-items:center;position:relative;overflow:hidden}.orb{position:absolute;width:220px;height:220px;border-radius:50%;background:linear-gradient(135deg,#20dfbd,#7655f5);opacity:.25}.diamond{font-size:105px;position:relative;filter:drop-shadow(0 12px 22px #23dfbd66)}.art-caption{position:absolute;bottom:20px;font-weight:900;letter-spacing:2px;font-size:12px}
-section{padding:58px 0}.catalog{background:linear-gradient(180deg,#0c1220,#090d18)}.section-head{text-align:center;max-width:700px;margin:0 auto 28px}.section-head h2{font-size:clamp(27px,4vw,38px);margin:12px 0 8px}.toolbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{background:#151e30;color:#b9c4d8;border:1px solid var(--line);padding:9px 13px;border-radius:25px;cursor:pointer}.filter.active{background:#1a4a4a;color:var(--mint);border-color:#20dcb577}.search{background:#121b2d;border:1px solid var(--line);border-radius:10px;color:white;padding:10px 13px;min-width:200px}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.product,.benefit,.step,.pay,.faq details{background:linear-gradient(145deg,#172136,#111827);border:1px solid var(--line);border-radius:16px;padding:18px}.product-head{display:flex;gap:12px;align-items:center}.product-icon{width:52px;height:52px;border-radius:14px;background:#164a61;display:grid;place-items:center;font-size:27px}.product h3{font-size:16px;margin:0 0 4px}.product small,.product-sub{color:var(--muted)}.product-price{text-align:center;color:var(--mint);font-size:19px;font-weight:900;margin:16px 0 3px}.product-sub{text-align:center;font-size:12px;margin-bottom:13px}.product .btn{width:100%}.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:30px}.benefits,.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.benefit h3,.step h3{margin:10px 0 6px}.benefit p,.step p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}.pay-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.pay{text-align:center;font-weight:800}.pay span{display:block;font-size:26px;margin-bottom:7px}.faq{max-width:800px;margin:auto}.faq details{margin:10px 0}.faq summary{font-weight:800;cursor:pointer}.faq p{color:var(--muted);line-height:1.6}.contact-box{padding:26px;border-radius:20px;background:linear-gradient(110deg,#202e52,#12483f);border:1px solid #3b6a75;display:flex;justify-content:space-between;align-items:center;gap:20px}.contact-box h2{margin:0 0 7px}.contact-box p{margin:0;color:#c3d0e2}footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.legal{margin-top:16px;padding-top:14px;border-top:1px solid #202a3d;line-height:1.6}
+section{padding:58px 0}.catalog{background:linear-gradient(180deg,#0c1220,#090d18)}.section-head{text-align:center;max-width:700px;margin:0 auto 28px}.section-head h2{font-size:clamp(27px,4vw,38px);margin:12px 0 8px}.toolbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{background:#151e30;color:#b9c4d8;border:1px solid var(--line);padding:9px 13px;border-radius:25px;cursor:pointer}.filter.active{background:#1a4a4a;color:var(--mint);border-color:#20dcb577}.search{background:#121b2d;border:1px solid var(--line);border-radius:10px;color:white;padding:10px 13px;min-width:200px}
+/* PROMOCIONES CARLOS PLAY */
+.promo-section{
+ margin:20px 0;
+}
+
+.promo-card{
+ position:relative;
+ overflow:hidden;
+ padding:25px 20px;
+ border-radius:18px;
+ border:1px solid #23dfbd88;
+ background:
+  radial-gradient(circle at 90% 10%,#7655f566,transparent 40%),
+  linear-gradient(120deg,#142d42,#17203b,#103d3a);
+ box-shadow:0 8px 25px #0005;
+}
+
+.promo-label{
+ display:inline-block;
+ color:#23dfbd;
+ font-size:12px;
+ font-weight:900;
+ letter-spacing:1.5px;
+}
+
+.promo-card h2{
+ font-size:clamp(22px,4vw,30px);
+ margin:12px 0 8px;
+ color:white;
+}
+
+.promo-card p{
+ color:#c5d4e8;
+ line-height:1.5;
+ margin:0 0 18px;
+}
+
+.promo-card a{
+ display:inline-block;
+ background:linear-gradient(100deg,#7655f5,#23dfbd);
+ color:white;
+ padding:11px 17px;
+ border-radius:10px;
+ font-weight:800;
+}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.product,.benefit,.step,.pay,.faq details{background:linear-gradient(145deg,#172136,#111827);border:1px solid var(--line);border-radius:16px;padding:18px}.product-head{display:flex;gap:12px;align-items:center}.product-icon{
+ width:100px;
+ height:100px;
+ flex:0 0 100px;
+ border-radius:16px;
+ overflow:hidden;
+ background:linear-gradient(135deg,#123d85,#5425a5);
+ border:1px solid #438cff;
+ box-shadow:0 0 15px #397bff55;
+ display:grid;
+ place-items:center;
+ font-size:35px;
+}
+
+.product-icon img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ display:block;
+  }.product h3{font-size:16px;margin:0 0 4px}.product small,.product-sub{color:var(--muted)}.product-price{text-align:center;color:var(--mint);font-size:19px;font-weight:900;margin:16px 0 3px}.product-sub{text-align:center;font-size:12px;margin-bottom:13px}.product .btn{width:100%}.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:30px}.benefits,.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.benefit h3,.step h3{margin:10px 0 6px}.benefit p,.step p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}.pay-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.pay{text-align:center;font-weight:800}.pay span{display:block;font-size:26px;margin-bottom:7px}.faq{max-width:800px;margin:auto}.faq details{margin:10px 0}.faq summary{font-weight:800;cursor:pointer}.faq p{color:var(--muted);line-height:1.6}.contact-box{padding:26px;border-radius:20px;background:linear-gradient(110deg,#202e52,#12483f);border:1px solid #3b6a75;display:flex;justify-content:space-between;align-items:center;gap:20px}.contact-box h2{margin:0 0 7px}.contact-box p{margin:0;color:#c3d0e2}footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.legal{margin-top:16px;padding-top:14px;border-top:1px solid #202a3d;line-height:1.6}
 .modal{position:fixed;inset:0;z-index:30;background:#030712df;display:none;align-items:center;justify-content:center;padding:15px;overflow:auto}.modal.show{display:flex}.dialog{width:min(450px,100%);max-height:94vh;overflow:auto;background:#121b2c;border:1px solid #35415a;border-radius:20px;padding:23px;position:relative}.close{position:absolute;right:13px;top:9px;background:none;border:0;color:#aab6ca;font-size:26px;cursor:pointer}.dialog h2{margin:8px 0}.dialog>p{color:var(--muted);font-size:13px;line-height:1.5}.tabs{display:flex;background:#0b1220;border-radius:10px;padding:4px;margin:17px 0}.tabs button{flex:1;padding:10px;border:0;border-radius:8px;background:transparent;color:#9eabc1;cursor:pointer;font-weight:800}.tabs button.active{background:#25334e;color:white}.field{display:block;margin:12px 0;color:#c8d2e3;font-size:13px;font-weight:700}.field input,.field select{display:block;width:100%;margin-top:7px;padding:12px;border:1px solid #34415a;background:#0c1423;border-radius:10px;color:white}.message{font-size:13px;color:var(--mint);min-height:20px;margin:10px 0;line-height:1.5}.message.error{color:#ff9b9b}.note{font-size:11px!important;color:#8f9cb2!important}.order-card{padding:12px;margin:9px 0;background:#0c1423;border:1px solid var(--line);border-radius:11px}.order-card small{display:block;color:var(--muted);margin-top:5px}
 @media(max-width:850px){.links{display:none}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:220px}.products{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.nav{padding:10px 0;align-items:flex-start}.brand{font-size:12px}.nav-actions{gap:5px;justify-content:flex-end;flex-wrap:wrap}.nav-actions .btn{font-size:10px;padding:8px}.hero{padding:45px 0}.products,.benefits,.steps{grid-template-columns:1fr}.pay-grid{grid-template-columns:repeat(2,1fr)}.contact-box{align-items:flex-start;flex-direction:column}.search{width:100%}}
 [hidden] {
   display: none !important;
   }
+.reviews-section{
+ margin:30px 0;
+ padding:20px;
+ background:var(--surface);
+ border:1px solid var(--line);
+ border-radius:18px;
+}
+
+.reviews-section h2{
+ margin-top:0;
+}
+
+#reviewsList{
+ display:grid;
+ gap:12px;
+}
+
+#reviewForm{
+ margin-top:20px;
+}
+
+#reviewRating,
+#reviewComment{
+ width:100%;
+ margin:10px 0;
+ padding:12px;
+ border-radius:10px;
+ border:1px solid var(--line);
+ background:var(--bg);
+ color:var(--text);
+}
+
+#reviewComment{
+ min-height:100px;
+ resize:vertical;
+}
+
+#sendReviewButton{
+ width:100%;
+ padding:13px;
+ border:0;
+ border-radius:10px;
+ cursor:pointer;
+ font-weight:bold;
+}
 </style>
 </head>
 <body>
@@ -29,7 +138,8 @@ section{padding:58px 0}.catalog{background:linear-gradient(180deg,#0c1220,#090d1
   <option value="saldo">📱 Saldo Móvil</option>
   <option value="transferencia">💳 Transferencia</option>
  </select>
- <button class="btn outline small" id="ordersButton" hidden type="button">Mis pedidos</button>
+ 
+ <button class="btn outline small" id="accountButton" hidden type="button">👤 Mi cuenta</button>
  <button class="btn small" id="adminButton" hidden type="button">👑 Administrador</button>
  <button class="btn outline small" id="loginButton" type="button">Iniciar sesión</button>
  <button class="btn small" id="registerButton" type="button">Crear cuenta</button>
@@ -38,7 +148,18 @@ section{padding:58px 0}.catalog{background:linear-gradient(180deg,#0c1220,#090d1
 </div></header>
 <main>
 <section class="hero" id="inicio"><div class="container hero-grid"><div><span class="eyebrow">⚡ TU TIENDA GAMER</span><h1>Recarga y vuelve<br>a la <span class="gradient">acción.</span></h1><p>Bienvenido a Carlos Play Recargas . Explora productos de Free Fire, consulta disponibilidad y solicita tu pedido fácilmente.</p><div class="hero-buttons"><a class="btn" href="#catalogo">💎 Explorar catálogo</a><button class="btn outline" id="heroRegister" type="button">Crear mi cuenta →</button></div><div class="trust"><span>Atención personalizada</span><span>Pedidos por WhatsApp</span><span>Diseño móvil</span></div></div><div class="hero-art"><div class="orb"></div><div class="diamond">💎</div><div class="art-caption">CARLOS PLAY • RECARGAS GAMER</div></div></div></section>
-<section class="catalog" id="catalogo"><div class="container"><div class="section-head"><span class="eyebrow">FREE FIRE LATAM</span><h2>Catálogo de <span class="gradient">productos</span></h2><p>Elige tu paquete. El precio y la disponibilidad se confirman antes del pago.</p></div><div class="toolbar"><div class="filters"><button class="filter active" data-filter="todos" type="button">Todos</button><button class="filter" data-filter="diamantes" type="button">Diamantes</button><button class="filter" data-filter="membresias" type="button">Membresías</button><button class="filter" data-filter="extras" type="button">Pases</button></div><input class="search" id="search" placeholder="Buscar producto..." aria-label="Buscar producto"></div><div class="products" id="products"><div class="empty">Cargando catálogo…</div></div><div class="legal">🔒 Para recargas por ID solo comparte tu ID de jugador. Nunca compartas tu contraseña ni códigos de verificación.</div></div></section>
+<section class="catalog" id="catalogo"><div class="container"><div class="section-head"><span class="eyebrow">FREE FIRE LATAM</span><h2>Catálogo de <span class="gradient">productos</span></h2><p>Elige tu paquete. El precio y la disponibilidad se confirman antes del pago.</p></div>
+<div class="promo-section" id="promociones">
+ <div class="promo-card">
+  <span class="promo-label">🔥 CARLOS PLAY</span>
+  <h2>¡PROMOCIONES ESPECIALES!</h2>
+  <p>Consulta nuestras ofertas disponibles de Free Fire.</p>
+  <a href="https://wa.me/5353689742?text=Hola%2C%20quiero%20consultar%20las%20promociones" target="_blank" rel="noopener">
+   Consultar promociones →
+  </a>
+ </div>
+</div>
+<div class="toolbar"><div class="filters"><button class="filter active" data-filter="todos" type="button">Todos</button><button class="filter" data-filter="diamantes" type="button">Diamantes</button><button class="filter" data-filter="membresias" type="button">Membresías</button><button class="filter" data-filter="extras" type="button">Pases</button></div><input class="search" id="search" placeholder="Buscar producto..." aria-label="Buscar producto"></div><div class="products" id="products"><div class="empty">Cargando catálogo…</div></div><div class="legal">🔒 Para recargas por ID solo comparte tu ID de jugador. Nunca compartas tu contraseña ni códigos de verificación.</div></div></section>
 <section id="ventajas"><div class="container"><div class="section-head"><span class="eyebrow">¿POR QUÉ CARLOS PLAY?</span><h2>Una experiencia <span class="gradient">más sencilla</span></h2><p>Información clara y contacto directo para que sepas cómo continuar.</p></div><div class="benefits"><article class="benefit"><div>⚡</div><h3>Atención directa</h3><p>Consulta precio, disponibilidad y entrega antes de confirmar.</p></article><article class="benefit"><div>🛡️</div><h3>Compra informada</h3><p>Confirma todos los detalles antes de realizar cualquier pago.</p></article><article class="benefit"><div>📱</div><h3>Desde tu móvil</h3><p>Diseño adaptable para teléfono, tableta y computadora.</p></article></div></div></section>
 <section id="pagos"><div class="container"><div class="section-head"><span class="eyebrow">FLEXIBILIDAD</span><h2>Métodos de <span class="gradient">pago</span></h2><p>Consulta por WhatsApp cuáles están disponibles para tu pedido.</p></div><div class="pay-grid"><div class="pay"><span>📲</span>Saldo móvil</div><div class="pay"><span>💳</span>Transferencia</div></div></div></section>
 <section><div class="container"><div class="section-head"><span class="eyebrow">CÓMO FUNCIONA</span><h2>Tu pedido en <span class="gradient">3 pasos</span></h2></div><div class="steps"><article class="step"><b class="gradient">PASO 01</b><h3>Elige tu producto</h3><p>Busca los diamantes, membresía o pase que deseas.</p></article><article class="step"><b class="gradient">PASO 02</b><h3>Consulta por WhatsApp</h3><p>Confirma precio, disponibilidad y método de pago.</p></article><article class="step"><b class="gradient">PASO 03</b><h3>Confirma tu pedido</h3><p>Conserva la confirmación de tu compra.</p></article></div></div></section>
@@ -52,6 +173,25 @@ section{padding:58px 0}.catalog{background:linear-gradient(180deg,#0c1220,#090d1
 <option value="Saldo móvil">📱 Saldo móvil</option>
 <option value="Transferencia">💳 Transferencia</option></select></label><div class="message" id="orderMessage" aria-live="polite"></div><button class="btn" id="orderSubmit" style="width:100%" type="submit">Guardar pedido</button></form><p class="note">El pedido queda pendiente. Esta página no cobra automáticamente.</p></div></div>
 <div class="modal" id="ordersModal" role="dialog" aria-modal="true"><div class="dialog"><button class="close" id="closeOrders" type="button">×</button><span class="eyebrow">TU CUENTA</span><h2>Mis pedidos</h2><div id="ordersList"></div></div></div>
+<div class="modal" id="accountModal" role="dialog" aria-modal="true">
+ <div class="dialog">
+  <button class="close" id="closeAccount" type="button">×</button>
+  <span class="eyebrow">CARLOS PLAY</span>
+  <h2>👤 Mi cuenta</h2>
+  <p id="accountEmail"></p>
+
+  <button class="btn outline" id="accountOrders" type="button">
+   📦 Ver mis pedidos
+  </button>
+
+  <button class="btn" id="changePassword" type="button">
+   🔐 Cambiar contraseña
+  </button>
+
+  <div class="message" id="accountMessage"></div>
+ </div>
+</div>
+
   <div class="modal" id="adminModal" role="dialog" aria-modal="true">
  <div class="dialog">
   <button class="close" id="closeAdmin" type="button">×</button>
@@ -77,14 +217,13 @@ let mode = "login";
 
 
 const products = [
- {name:"110 Diamantes",cat:"diamantes",icon:"💎",detail:"Paquete de 110 diamantes",saldo:"350",transferencia:"1.000"},
- {name:"341 Diamantes",cat:"diamantes",icon:"💎",detail:"Paquete de 341 diamantes",saldo:"950",transferencia:"3.000"},
+{name:"110 Diamantes",cat:"diamantes",icon:"💎",image:"images/110-diamantes.png",detail:"Paquete de 110 diamantes",saldo:"350",transferencia:"1.000"}, {name:"341 Diamantes",cat:"diamantes",icon:"💎",detail:"Paquete de 341 diamantes",saldo:"950",transferencia:"3.000"},
  {name:"572 Diamantes",cat:"diamantes",icon:"💎",detail:"Paquete de 572 diamantes",saldo:"1.600",transferencia:"5.000"},
  {name:"1.166 Diamantes",cat:"diamantes",icon:"💎",detail:"Paquete de 1.166 diamantes",saldo:"2.950",transferencia:"10.000"},
  {name:"2.398 Diamantes",cat:"diamantes",icon:"💎",detail:"Paquete de 2.398 diamantes",saldo:"5.800",transferencia:"19.000"},
  {name:"6.160 Diamantes",cat:"diamantes",icon:"💎",detail:"Paquete de 6.160 diamantes",saldo:"14.700",transferencia:"46.500"},
  {name:"Membresía semanal",cat:"membresias",icon:"🎟️",detail:"Membresía semanal",saldo:"950",transferencia:"2.900"},
- {name:"Membresía mensual",cat:"membresias",icon:"👑",detail:"Membresía mensual",saldo:"4.440",transferencia:"14.850"},
+  {name:"Membresía mensual",cat:"membresias",icon:"👑",detail:"Membresía mensual",saldo:"4.440",transferencia:"14.850"},
  {name:"Pase Booyah",cat:"extras",icon:"🔥",detail:"Pase Booyah",saldo:"1.650",transferencia:"5.200"}
 ];
 
@@ -107,15 +246,88 @@ function initSupabase(){
 }
 let priceMethod = "saldo";
 
-function renderProducts(filter="todos",query=""){
+async function loadReviews(){
+ if(!db) return;
+
+ const {data,error}=await db
+  .from("reviews")
+  .select("rating,comment,created_at")
+  .eq("approved",true)
+  .order("created_at",{ascending:false});
+
+ if(error){
+  console.error("Error cargando opiniones:",error);
+  return;
+ }
+
+ $("reviewsList").innerHTML=data.length
+  ?data.map(r=>`
+    <article class="product">
+     <div>${"⭐".repeat(r.rating)}</div>
+     <p>${escapeHTML(r.comment||"Sin comentario")}</p>
+     <small>${new Date(r.created_at).toLocaleDateString("es-ES")}</small>
+    </article>
+   `).join("")
+  :"<p>Aún no hay opiniones publicadas.</p>";
+}
+
+let selectedReviewOrderId = null;
+
+function openReview(orderId){
+ selectedReviewOrderId = orderId;
+
+ $("reviewForm").hidden = false;
+
+ $("reviewForm").scrollIntoView({
+  behavior:"smooth",
+  block:"center"
+ });
+
+async function sendReview(){
+ if(!currentUser){
+  alert("Inicia sesión para valorar la tienda.");
+  openModal("login");
+  return;
+ }
+
+ const rating=Number($("reviewRating").value);
+ const comment=$("reviewComment").value.trim();
+
+ if(!rating || rating<1 || rating>5){
+  alert("Selecciona una valoración válida.");
+  return;
+ }
+
+ const {error}=await db.from("reviews").insert({
+  user_id:currentUser.id,
+  order_id:selectedReviewOrderId,
+  rating,
+  comment
+});
+
+ if(error){
+  alert("No se pudo enviar la valoración: "+friendlyError(error));
+  return;
+ }
+
+ $("reviewComment").value="";
+$("reviewForm").hidden = true;
+selectedReviewOrderId = null;
+ alert("¡Valoración enviada! Está pendiente de aprobación.");
+ loadReviews();
+}
+ function renderProducts(filter="todos",query=""){
  const list=products.filter(p=>(filter==="todos"||p.cat===filter)&&
   (p.name+" "+p.detail).toLowerCase().includes(query.toLowerCase()));
 
  $("products").innerHTML=list.length?list.map(p=>`
   <article class="product">
    <div class="product-head">
-    <div class="product-icon">${p.icon}</div>
-    <div><h3>${p.name}</h3><small>${p.detail}</small></div>
+<div class="product-icon">
+ ${p.image
+  ? `<img src="${p.image}" alt="${p.name}">`
+  : p.icon}
+</div>    <div><h3>${p.name}</h3><small>${p.detail}</small></div>
    </div>
    <div class="product-price">
     ${priceMethod==="saldo"?p.saldo+" 📲":p.transferencia+" 💳"}
@@ -132,7 +344,7 @@ function renderProducts(filter="todos",query=""){
  document.querySelectorAll(".buy-button").forEach(btn=>
   btn.addEventListener("click",()=>openOrder(products[Number(btn.dataset.product)]))
  );
-}
+ }
 function openModal(which="login"){
  mode=which;updateAuthMode();showMessage("authMessage","");$("authModal").classList.add("show");
 }
@@ -156,9 +368,9 @@ function updateAccountUI(){
  $("loginButton").hidden=logged;
  $("registerButton").hidden=logged;
  $("heroRegister").hidden=logged;
- $("ordersButton").hidden=!logged;
  $("logoutButton").hidden=!logged;
  $("adminButton").hidden=!isAdmin;
+ $("accountButton").hidden=!logged;
 }
 async function checkAdmin(){
  isAdmin = false;
@@ -193,7 +405,7 @@ async function refreshSession(){
   return;
  }
 
- const {data,error}=await db.auth.getSession();
+const {data,error}=await db.auth.getSession();
 
  if(error){
   console.error(error);
@@ -258,8 +470,8 @@ async function submitOrder(event){
   closeOrder();
   openModal("login");
   return;
- }
-
+  }
+  
  if(!db){
   showMessage("orderMessage","Configura Supabase antes de guardar pedidos.",true);
   return;
@@ -274,7 +486,7 @@ async function submitOrder(event){
   status:"pendiente"
  };
 
- if(!payload.player_id || !payload.region || !payload.payment_method){
+if(!payload.player_id || !payload.region || !payload.payment_method){
   showMessage("orderMessage","Completa todos los campos.",true);
   return;
  }
@@ -318,6 +530,47 @@ async function submitOrder(event){
  }
 }
 
+function openAccount(){
+ if(!currentUser){
+  openModal("login");
+  return;
+ }
+
+ $("accountEmail").textContent=currentUser.email || "Cuenta de cliente";
+ showMessage("accountMessage","");
+ $("accountModal").classList.add("show");
+}
+
+async function changeAccountPassword(){
+ const newPassword=prompt("Escribe tu nueva contraseña (mínimo 8 caracteres):");
+
+ if(!newPassword) return;
+
+ if(newPassword.length<8){
+  alert("La contraseña debe tener al menos 8 caracteres.");
+  return;
+ }
+
+ const confirmPassword=prompt("Repite tu nueva contraseña:");
+
+ if(newPassword!==confirmPassword){
+  alert("Las contraseñas no coinciden.");
+  return;
+ }
+
+ const {error}=await db.auth.updateUser({
+  password:newPassword
+ });
+
+ if(error){
+  alert("No se pudo cambiar la contraseña: "+friendlyError(error));
+  return;
+ }
+
+ alert("¡Contraseña actualizada correctamente!");
+}
+
+
 async function openAdminPanel(){
  if(!currentUser || !isAdmin){
   alert("No tienes permisos de administrador.");
@@ -332,52 +585,172 @@ async function openAdminPanel(){
  if(error){
   alert("Error cargando pedidos: "+friendlyError(error));
   return;
-   }
-  
- let html="<h2>👑 Panel de Administrador</h2>";
-
- if(!data.length){
-  html+="<p>No hay pedidos todavía.</p>";
- }else{
-  data.forEach(o=>{
-   html+=`
-    <div class="order-card">
-     <b>${escapeHTML(o.product_name)}</b>
-     <p>ID: ${escapeHTML(o.player_id)}</p>
-     <p>Estado: ${escapeHTML(o.status)}</p>
-     <select onchange="changeOrderStatus('${o.id}',this.value)">
-      <option value="pendiente">Pendiente</option>
-      <option value="completado">Completada</option>
-      <option value="cancelado">Cancelada</option>
-     </select>
-    </div>`;
-  });
  }
 
- $("adminContent").innerHTML=html;
+const orders=data || [];
+
+ const total=orders.length;
+ const pendientes=orders.filter(o=>o.status==="pendiente").length;
+ const completados=orders.filter(o=>o.status==="completado").length;
+ const cancelados=orders.filter(o=>o.status==="cancelado").length;
+
+ let html=`
+
+  <h3>📊 Estadísticas de pedidos</h3>
+
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:15px 0;">
+
+   <div class="order-card">
+    <h2>${total}</h2>
+    <p>📦 Pedidos totales</p>
+   </div>
+
+   <div class="order-card">
+    <h2>${pendientes}</h2>
+    <p>🕒 Pendientes</p>
+   </div>
+
+   <div class="order-card">
+    <h2>${completados}</h2>
+    <p>✅ Completados</p>
+   </div>
+
+   <div class="order-card">
+    <h2>${cancelados}</h2>
+    <p>❌ Cancelados</p>
+   </div>
+
+  </div>
+
+  <h3>🔎 Buscar pedidos</h3>
+
+  <input
+   type="search"
+   id="adminOrderSearch"
+   placeholder="Buscar por ID, pedido o producto..."
+   style="width:100%;padding:12px;margin:12px 0;border-radius:10px;"
+  >
+
+  <div id="adminOrdersResults"></div>
+ `;
+
+   $("adminContent").innerHTML=html;
+
+ const results=$("adminOrdersResults");
+
+ function renderAdminOrders(query=""){
+  const search=query.trim().toLowerCase();
+
+  const filtered=orders.filter(o=>{
+   return [
+    o.id,
+    o.player_id,
+    o.product_name,
+    o.status
+   ].some(value=>String(value??"").toLowerCase().includes(search));
+  });
+
+  if(!filtered.length){
+   results.innerHTML="<p>No se encontraron pedidos.</p>";
+   return;
+  }
+
+  results.innerHTML=filtered.map(o=>`
+   <div class="order-card">
+    <b>${escapeHTML(o.product_name)}</b>
+    <p>Número: ${escapeHTML(o.id)}</p>
+    <p>ID jugador: ${escapeHTML(o.player_id)}</p>
+    <p>Región: ${escapeHTML(o.region)}</p>
+    <p>Estado: ${escapeHTML(o.status)}</p>
+
+    <select onchange="changeOrderStatus('${o.id}',this.value)">
+     <option value="pendiente" ${o.status==="pendiente"?"selected":""}>Pendiente</option>
+     <option value="completado" ${o.status==="completado"?"selected":""}>Completado</option>
+     <option value="cancelado" ${o.status==="cancelado"?"selected":""}>Cancelado</option>
+    </select>
+   </div>
+  `).join("");
+ }
+
+ $("adminOrderSearch").addEventListener("input",event=>{
+  renderAdminOrders(event.target.value);
+ });
+
+ renderAdminOrders();
+
  $("adminModal").classList.add("show");
 }
- async function openOrders(){
+
+ 
+async function openOrders(){
  if(!currentUser){openModal("login");return;}
- $("ordersModal").classList.add("show");$("ordersList").innerHTML="<p>Cargando pedidos…</p>";
- if(!db){$("ordersList").textContent="Configura Supabase para consultar tus pedidos.";return;}
+
+ $("ordersModal").classList.add("show");
+ $("ordersList").innerHTML="<p>Cargando pedidos…</p>";
+
+ if(!db){
+  $("ordersList").textContent="Configura Supabase para consultar tus pedidos.";
+  return;
+ }
+
  try{
   const {data,error}=await db.from("orders")
-.select("id,product_name,player_id,region,payment_method,status,created_at")
-    .eq("user_id",currentUser.id)
+   .select("id,product_name,player_id,region,payment_method,status,created_at")
+   .eq("user_id",currentUser.id)
    .order("created_at",{ascending:false})
    .limit(50);
+
   if(error)throw error;
-  $("ordersList").innerHTML=data.length?data.map(o=>`<div class="order-card"><b>${escapeHTML(o.product_name)}</b><small>ID: ${escapeHTML(o.player_id)} · Región: ${escapeHTML(o.region)}<br>Pago: ${escapeHTML(o.payment_method)} · Estado: ${escapeHTML(o.status)}<br>${o.created_at?new Date(o.created_at).toLocaleString("es-ES"):""}</small></div>`).join(""):"<p>Aún no tienes pedidos.</p>";
- }catch(error){$("ordersList").textContent="No se pudieron cargar los pedidos. Comprueba la tabla orders y sus políticas RLS. "+friendlyError(error);}
+
+  const estados={
+   pendiente:"🕒 Pendiente",
+   en_revision:"🔎 En revisión",
+   completado:"✅ Completado",
+   cancelado:"❌ Cancelado"
+  };
+
+  $("ordersList").innerHTML=data.length?data.map(o=>`
+ <div class="order-card">
+  <b>${escapeHTML(o.product_name)}</b>
+  <small>
+   ID: ${escapeHTML(o.player_id)} · Región: ${escapeHTML(o.region)}<br>
+   Pago: ${escapeHTML(o.payment_method)}<br>
+   Estado: <strong>${estados[o.status] || escapeHTML(o.status)}</strong><br>
+   Fecha: ${o.created_at?new Date(o.created_at).toLocaleString("es-ES"):""}
+   <br>
+   <button class="btn outline small" type="button"
+    onclick="copyPlayerId('${escapeHTML(o.player_id)}')">
+    📋 Copiar ID
+   </button>
+   ${o.status==="completado"?`
+    <button class="btn small" type="button"
+     onclick="openReview('${o.id}')">
+     ⭐ Valorar pedido
+    </button>`:""}
+  </small>
+ </div>
+`).join(""):"<p>Aún no tienes pedidos.</p>";
+
+ }catch(error){
+  $("ordersList").textContent="No se pudieron cargar los pedidos. Comprueba la tabla orders y sus políticas RLS. "+friendlyError(error);
+ }
 }
+
+async function copyPlayerId(playerId){
+ try{
+  await navigator.clipboard.writeText(playerId);
+  alert("¡ID copiado correctamente! 📋");
+ }catch(error){
+  alert("No se pudo copiar el ID. Inténtalo manualmente.");
+ }
+       }
 async function changeOrderStatus(orderId,newStatus){
  if(!currentUser || !isAdmin){
   alert("No tienes permisos.");
   return;
  }
 
- const allowed=["pendiente","completado","cancelado"];
+const allowed=["pendiente","completado","cancelado"];
 
  if(!allowed.includes(newStatus)) return;
 
@@ -390,22 +763,38 @@ async function changeOrderStatus(orderId,newStatus){
   alert("No se pudo actualizar: "+friendlyError(error));
   return;
  }
-  
+
  alert("¡Estado del pedido actualizado!");
  await openAdminPanel();
-  }
-  function closeOrders(){$("ordersModal").classList.remove("show");}
-function escapeHTML(value){return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));}
+}
+
+function closeOrders(){
+ $("ordersModal").classList.remove("show");
+}
+
+function escapeHTML(value){
+ return String(value??"").replace(/[&<>"']/g,ch=>({
+  "&":"&amp;",
+  "<":"&lt;",
+  ">":"&gt;",
+  '"':"&quot;",
+  "'":"&#39;"
+ }[ch]));
+}
 
 document.addEventListener("DOMContentLoaded",()=>{
  renderProducts();
+
  $("priceMethodSelect").addEventListener("change",(event)=>{
- priceMethod=event.target.value;
- renderProducts();
-});
+  priceMethod=event.target.value;
+  renderProducts();
+ });
+
  initSupabase();
+ loadReviews();
  refreshSession();
  $("loginButton").addEventListener("click",()=>openModal("login"));
+ $("sendReviewButton").addEventListener("click",sendReview);
  $("registerButton").addEventListener("click",()=>openModal("register"));
  $("heroRegister").addEventListener("click",()=>openModal("register"));
  $("closeAuth").addEventListener("click",closeModal);
@@ -413,8 +802,19 @@ document.addEventListener("DOMContentLoaded",()=>{
  $("registerTab").addEventListener("click",()=>{mode="register";updateAuthMode();});
  $("authForm").addEventListener("submit",submitAuth);
  $("logoutButton").addEventListener("click",logout);
- $("ordersButton").addEventListener("click",openOrders);
  $("adminButton").addEventListener("click",openAdminPanel);
+ $("accountButton").addEventListener("click",openAccount);
+
+$("closeAccount").addEventListener("click",()=>{
+ $("accountModal").classList.remove("show");
+});
+
+$("accountOrders").addEventListener("click",()=>{
+ $("accountModal").classList.remove("show");
+ openOrders();
+});
+
+$("changePassword").addEventListener("click",changeAccountPassword);
  $("closeOrder").addEventListener("click",closeOrder);
  $("closeOrders").addEventListener("click",closeOrders);
  $("closeAdmin").addEventListener("click",()=>{
@@ -430,5 +830,33 @@ document.addEventListener("DOMContentLoaded",()=>{
  document.addEventListener("keydown",event=>{if(event.key==="Escape")document.querySelectorAll(".modal.show").forEach(m=>m.classList.remove("show"));});
 });
 </script>
+<section id="reviewsSection" class="reviews-section">
+  <h2>⭐ Opiniones de nuestros clientes</h2>
+
+  <div id="reviewsList">
+    <p>Cargando opiniones...</p>
+  </div>
+
+  <div id="reviewForm" hidden>
+    <h3>Deja tu valoración</h3>
+
+    <label>¿Cuántas estrellas nos das?</label>
+    <select id="reviewRating">
+      <option value="5">⭐⭐⭐⭐⭐</option>
+      <option value="4">⭐⭐⭐⭐</option>
+      <option value="3">⭐⭐⭐</option>
+      <option value="2">⭐⭐</option>
+      <option value="1">⭐</option>
+    </select>
+
+    <textarea id="reviewComment"
+      placeholder="Escribe tu opinión..."
+      maxlength="500"></textarea>
+
+    <button type="button" id="sendReviewButton">
+      Enviar valoración
+    </button>
+  </div>
+</section>
 </body>
 </html>
